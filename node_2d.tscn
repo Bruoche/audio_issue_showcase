@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://0m6pn0vnejpm"]
+
+[ext_resource type="Script" uid="uid://cjktthmt08t3r" path="res://node_2d.gd" id="1_0e48y"]
+[ext_resource type="AudioStream" uid="uid://dojdma7cyhh86" path="res://arrow.wav" id="2_epypp"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_0e48y")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("2_epypp")
